@@ -1,0 +1,14 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.idea/
+.vscode/
+build/
+dist/
+*.pkl
+*.h5
+*.pt
+*.pth
